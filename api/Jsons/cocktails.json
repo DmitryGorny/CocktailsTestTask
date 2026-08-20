@@ -1,0 +1,191 @@
+[
+  {
+    "id": 1,
+    "name": "Moscow Mule",
+    "description": "A refreshing ginger-lime vodka cocktail served in a copper mug.",
+    "recipe": {
+      "steps": [
+        {
+          "order": 1,
+          "text": "Fill a copper mug with ice."
+        },
+        {
+          "order": 2,
+          "text": "Add vodka and fresh lime juice."
+        },
+        {
+          "order": 3,
+          "text": "Top with ginger beer and stir gently."
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "name": "Old Fashioned",
+    "description": "A classic whiskey cocktail built with sugar, bitters and an orange twist.",
+    "recipe": {
+      "steps": [
+        {
+          "order": 1,
+          "text": "Muddle a sugar cube with a few dashes of Angostura bitters."
+        },
+        {
+          "order": 2,
+          "text": "Add bourbon and a large ice cube, stir until chilled."
+        },
+        {
+          "order": 3,
+          "text": "Garnish with an orange twist."
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "name": "Margarita",
+    "description": "Tequila, triple sec and lime juice, served on the rocks with a salt rim.",
+    "recipe": {
+      "steps": [
+        {
+          "order": 1,
+          "text": "Rim the glass with salt."
+        },
+        {
+          "order": 2,
+          "text": "Shake tequila, triple sec and lime juice with ice."
+        },
+        {
+          "order": 3,
+          "text": "Strain into the glass filled with fresh ice."
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "name": "Negroni",
+    "description": "An Italian aperitif — equal parts gin, Campari and sweet vermouth.",
+    "recipe": {
+      "steps": [
+        {
+          "order": 1,
+          "text": "Add gin, Campari and sweet vermouth to a mixing glass with ice."
+        },
+        {
+          "order": 2,
+          "text": "Stir until well chilled."
+        },
+        {
+          "order": 3,
+          "text": "Strain into a rocks glass over fresh ice and garnish with orange peel."
+        }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "name": "Daiquiri",
+    "description": "A crisp rum sour with lime and sugar, shaken until frothy.",
+    "recipe": {
+      "steps": [
+        {
+          "order": 1,
+          "text": "Add white rum, fresh lime juice and simple syrup to a shaker with ice."
+        },
+        {
+          "order": 2,
+          "text": "Shake hard for 10–12 seconds."
+        },
+        {
+          "order": 3,
+          "text": "Double strain into a chilled coupe glass."
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "name": "Mojito",
+    "description": "A Cuban highball with rum, mint, lime and soda water.",
+    "recipe": {
+      "steps": [
+        {
+          "order": 1,
+          "text": "Gently muddle mint leaves with sugar and lime juice."
+        },
+        {
+          "order": 2,
+          "text": "Add rum and fill the glass with crushed ice."
+        },
+        {
+          "order": 3,
+          "text": "Top with soda water and stir. Garnish with a mint sprig."
+        }
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "name": "Whiskey Sour",
+    "description": "Bourbon, lemon juice and sugar, shaken to a silky foam.",
+    "recipe": {
+      "steps": [
+        {
+          "order": 1,
+          "text": "Add bourbon, lemon juice, simple syrup and egg white to a shaker (dry shake, no ice)."
+        },
+        {
+          "order": 2,
+          "text": "Add ice and shake again until well chilled."
+        },
+        {
+          "order": 3,
+          "text": "Strain into a rocks glass over ice, garnish with an Angostura dash."
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "name": "Espresso Martini",
+    "description": "Vodka, coffee liqueur and fresh espresso, shaken until it foams.",
+    "recipe": {
+      "steps": [
+        {
+          "order": 1,
+          "text": "Brew a fresh shot of espresso and let it cool slightly."
+        },
+        {
+          "order": 2,
+          "text": "Add vodka, coffee liqueur and espresso to a shaker with ice."
+        },
+        {
+          "order": 3,
+          "text": "Shake hard and double strain into a chilled coupe. Garnish with three coffee beans."
+        }
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "name": "Manhattan",
+    "description": "Rye whiskey, sweet vermouth and bitters, stirred and served up.",
+    "recipe": {
+      "steps": [
+        {
+          "order": 1,
+          "text": "Add rye whiskey, sweet vermouth and Angostura bitters to a mixing glass with ice."
+        },
+        {
+          "order": 2,
+          "text": "Stir until well chilled."
+        },
+        {
+          "order": 3,
+          "text": "Strain into a chilled coupe and garnish with a maraschino cherry."
+        }
+      ]
+    }
+  }
+]
