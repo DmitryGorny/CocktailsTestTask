@@ -75,5 +75,13 @@ namespace api.Repository
             Delete(cocktail.Id);
             Create(cocktail);
         }
+
+        public int GetTotalCount()
+        {
+            _cache.TryGetValue("All", out List<Cocktail>? cocktails);
+            if (cocktails == null)
+                throw new Exception("List of coctails wasnt found");
+            return cocktails.Count;
+        }
     }
 }
