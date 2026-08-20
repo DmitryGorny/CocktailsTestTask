@@ -5,7 +5,7 @@ namespace api.Service.Cocktail
 {
     public interface ICocktailService
     {
-        public Task<List<CocktailPreviewDto>> Get(int start, int size);
+        public Task<PagedResult<CocktailPreviewDto>> Get(int start, int size);
         public Task<Models.Cocktail> Get(int id);
         public Task Create(CreateCocktailDto createCocktail, List<CreateStepDto> steps, CancellationToken cancellationToken = default);
         public Task Delete(int id, CancellationToken cancellationToken = default);

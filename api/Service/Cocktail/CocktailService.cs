@@ -35,15 +35,21 @@ namespace api.Service.Cocktail
             await _jsonService.DeleteAsync(_config["JsonFilePath"]!, id, cancellationToken);
         }
 
-        public async Task<List<CocktailPreviewDto>> Get(int start, int size)
+        public async Task<PagedResult<CocktailPreviewDto>> Get(int start, int size)
         {
             try
             {
-                return _repo.Get(start, size).Select(c => c.ToPreviewDto()).ToList();
+                return new PagedResult<CocktailPreviewDto> {
+                    Items = _repo.Get(start, size).Select(c => c.ToPreviewDto()).ToList(),
+                    TotalCount = _repo.GetTotalCount()
+                };
             } catch (Exception ex)
             {
                 await SetAllCocktails();
-                return _repo.Get(start, size).Select(c => c.ToPreviewDto()).ToList();
+                return new PagedResult<CocktailPreviewDto> {
+                    Items = _repo.Get(start, size).Select(c => c.ToPreviewDto()).ToList(),
+                    TotalCount = _repo.GetTotalCount()
+                };
             }
         }
 
