@@ -14,7 +14,7 @@ namespace api.Service.Json
                 WriteIndented = true,                              
                 PropertyNamingPolicy = JsonNamingPolicy.CamelCase,  
                 DefaultIgnoreCondition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull,
-                PropertyNameCaseInsensitive = true
+                PropertyNameCaseInsensitive = true,
             };
         }
         public async Task<List<Models.Cocktail>> ReadAllAsync(string filePath, CancellationToken cancellationToken = default)

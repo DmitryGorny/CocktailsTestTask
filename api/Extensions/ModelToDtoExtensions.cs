@@ -16,6 +16,9 @@ namespace api.Extensions
                 Id = cocktail.Id,
                 Name = cocktail.Name,
                 ImageBase64 = cocktail.ImageBase64,
+                Description = cocktail.Description,
+                Taste = cocktail.Taste,
+                CreationTime = cocktail.CreationTime
             };
         }
     }

@@ -24,6 +24,8 @@ namespace api.Extensions
                 Name = dto.Name,
                 Description = dto.Description,
                 ImageBase64 = dto.ImageBase64,
+                Taste = dto.Taste,
+                CreationTime = dto.CreationTime
             };
         }
     }
