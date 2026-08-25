@@ -1,0 +1,66 @@
+<div class="flex justify-start w-full box-border align-center">
+     <div class="flex gap-2 mb-5">
+        <a
+            routerLink="cards"
+            routerLinkActive="bg-orange-500!"
+            class="
+                box-border
+                flex
+                items-center
+                justify-center
+                w-[34px]
+                h-[34px]
+                rounded-lg
+                border-2
+                border-transparent
+                bg-[rgb(37,26,46)]
+                cursor-pointer
+                transition-colors
+                duration-150
+                hover:bg-[rgb(50,36,62)]
+            "
+            title="Карточки"
+        >
+            <img
+                class="block w-full h-full object-contain"
+                src="cards.png"
+                alt="Карточки"
+            >
+        </a>
+
+        <a
+            routerLink="table"
+            routerLinkActive="bg-orange-500!"
+            class="
+                box-border
+                flex
+                items-center
+                justify-center
+                w-[34px]
+                h-[34px]
+                rounded-lg
+                border-2
+                border-transparent
+                bg-[rgb(37,26,46)]
+                cursor-pointer
+                transition-colors
+                duration-150
+                hover:bg-[rgb(50,36,62)]
+            "
+            title="Таблица"
+        >
+            <img
+                class="block w-full h-full object-contain"
+                src="table.png"
+                alt="Таблица"
+            >
+        </a>
+    </div>
+    <app-filtration class="ml-auto"></app-filtration>
+</div>
+
+<div class="w-[1300px] flex-1">
+    <router-outlet></router-outlet>
+</div>
+
+<app-paginator></app-paginator>
