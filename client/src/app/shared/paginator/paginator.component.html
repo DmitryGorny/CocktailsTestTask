@@ -1,0 +1,32 @@
+<mat-paginator [length]="totalCount()"
+               [pageSize]="size()"
+               [pageSizeOptions]="[5, 10, 25]"
+               [pageIndex]="page"
+               (page)="onPageChange($event)"
+               aria-label="Выберите страницу"
+
+               class="
+               bg-[rgb(28,20,36)]! 
+               text-white! 
+               p-2
+               
+               [&_.mat-mdc-paginator-page-size-label]:text-white/80!
+               [&_.mat-mdc-paginator-range-label]:text-white/80!
+               [&_.mat-mdc-select-value]:text-white/80!
+               
+               [&_.mat-mdc-select-arrow_svg]:fill-white/80!
+               
+               [&_.mat-mdc-icon-button]:text-white!
+               [&_.mat-mdc-icon-button_svg]:fill-white!
+               [&_.mat-mdc-icon-button_svg]:text-white!
+               [&_.mat-mdc-icon-button]:transition-colors!
+               
+               [&_.mat-mdc-icon-button:hover:not([disabled])]:text-orange-500!
+               [&_.mat-mdc-icon-button:hover:not([disabled])_svg]:fill-orange-500!
+               [&_.mat-mdc-icon-button:hover:not([disabled])_svg]:text-orange-500!
+               [&_.mat-mdc-icon-button:hover:not([disabled])]:bg-orange-500/10!
+               
+               [&_.mat-mdc-icon-button[disabled]]:text-white/20!
+               [&_.mat-mdc-icon-button[disabled]_svg]:fill-white/20!
+               ">
+</mat-paginator>
