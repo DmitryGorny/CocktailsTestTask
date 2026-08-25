@@ -1,0 +1,81 @@
+<section class="w-[900px] mx-auto px-6 pb-16">
+
+    <button mat-mini-fab
+        class="
+        bg-[rgb(28,20,36)]!
+        border-2!
+        border-orange-500!
+        shadow-lg
+        transition-colors
+        duration-150
+        hover:bg-[rgb(45,32,58)]!
+        "
+        (click)="onHomeClick()">
+        <mat-icon class="text-white!">home</mat-icon>
+    </button>
+
+    @if (cocktailCard(); as card) {
+
+        <app-detailed-header
+            [cocktailHeader]="card"
+            [steps_number]="card.recipe.steps.length"
+            [detailedMode]="detailedMode"></app-detailed-header>
+
+        @if (detailedMode !== DetailedMode.Read) 
+        {
+            <button
+                class="
+                mt-4
+                px-5
+                py-2
+                rounded-full
+                bg-[rgb(28,20,36)]!
+                border-2!
+                border-orange-500!
+                text-white!
+                font-medium
+                shadow-lg
+                transition-colors
+                duration-150
+                hover:bg-[rgb(45,32,58)]!
+                "
+                (click)="addStep()">
+                Добавить шаг
+            </button>
+        }
+        
+        <div class="mt-8 flex flex-col gap-4">
+            @for(step of card.recipe.steps; track $index) {
+                <app-detailed-steps
+                [step]="step"
+                [detailedMode]="detailedMode"
+                ></app-detailed-steps>
+            }
+        </div>
+
+        @if(detailedMode !== DetailedMode.Read) {
+            <button
+                class="
+                mt-8
+                px-6
+                py-2.5
+                rounded-full
+                bg-orange-500!
+                text-[rgb(28,20,36)]!
+                font-semibold
+                shadow-lg
+                transition-colors
+                duration-150
+                hover:bg-orange-400!
+                flex
+                items-center
+                gap-2
+                "
+                (click)="save()">
+                <mat-icon class="text-base!">save</mat-icon>
+                Сохранить коктейль
+            </button>
+        }
+
+    }
+</section>
