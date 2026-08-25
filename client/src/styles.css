@@ -1,3 +1,17 @@
 /* You can add global styles to this file, and also import other style files */
 
 @import 'tailwindcss';
+
+@layer base {
+  button {
+    @apply cursor-pointer;
+  }
+}
+
+body {
+  @apply bg-[rgb(28,20,36)];
+}
+
+html {
+    scrollbar-gutter: stable;
+}
