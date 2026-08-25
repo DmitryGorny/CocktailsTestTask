@@ -1,0 +1,291 @@
+<div class="ml-auto flex items-center gap-0 overflow-hidden border border-neutral-800 rounded-lg shadow-xl h-[40px]">
+
+    <mat-select 
+        [value]="filtrationModel.name" 
+        (selectionChange)="valueChanged($event.value, 'name')"
+        (openedChange)="!$event && applyFilter()" 
+        multiple
+        placeholder="Название"
+        class="
+            w-[160px]
+            h-[40px]
+            bg-[rgb(37,26,46)]!
+            text-white!
+            text-[14px]
+            px-4
+            flex
+            items-center
+            cursor-pointer
+            transition-colors
+            border-r
+            border-neutral-800/80
+            [&_.mat-mdc-select-trigger]:w-full!
+            [&_.mat-mdc-select-trigger]:h-full!
+            [&_.mat-mdc-select-trigger]:flex!
+            [&_.mat-mdc-select-trigger]:items-center!
+            [&_.mat-mdc-select-value]:flex-grow!
+            [&_.mat-mdc-select-value]:w-full!
+            [&_.mat-mdc-select-arrow-wrapper]:ml-auto!
+            [&_.mat-mdc-select-arrow-wrapper]:flex!
+            [&_.mat-mdc-select-arrow-wrapper]:items-center!
+            [&_.mat-mdc-select-trigger]:gap-3!
+            [&_.mat-mdc-select-placeholder]:text-white/60!
+            [&_.mat-mdc-select-placeholder]:transition-colors
+            [&_.mat-mdc-select-value]:text-white!
+            [&_.mat-mdc-select-value]:text-[14px]!
+            [&_.mat-mdc-select-arrow_svg]:fill-white/60!
+            [&_.mat-mdc-select-arrow_svg]:transition-colors
+            [&:hover_.mat-mdc-select-placeholder]:text-orange-500!
+            [&:hover_.mat-mdc-select-arrow_svg]:fill-orange-500!
+        "
+        panelClass="
+            [html_&_.cdk-overlay-pane]:min-w-[260px]!
+            [html_&_.cdk-overlay-pane]:max-w-[260px]!
+            bg-[rgb(37,26,46)]! 
+            w-[290px]!
+            rounded-xl!
+            border 
+            border-white/10! 
+            shadow-2xl!
+            max-h-[280px]!
+            p-1.5
+            [&_.mat-mdc-option]:min-h-[38px]!
+            [&_.mat-mdc-option]:rounded-lg!
+            [&_.mat-mdc-option]:text-white!
+            [&_.mat-mdc-option_span]:text-[14px]!
+            [&_.mdc-checkbox]:scale-75!
+            [&_.mdc-checkbox]:mr-1!
+            [&_.mdc-checkbox__background]:border-white/40!
+            [&_.mdc-checkbox__native-control:enabled:checked~.mdc-checkbox__background]:bg-orange-500!
+            [&_.mdc-checkbox__native-control:enabled:checked~.mdc-checkbox__background]:border-orange-500!
+            [&_.mat-mdc-option:hover:not(.mdc-list-item--disabled)]:bg-orange-500/10!
+            [&_.mat-mdc-option.mat-mdc-option-active]:bg-orange-500/10!
+            [&_.mdc-list-item--selected:not(.mdc-list-item--disabled)]:bg-orange-500/15!
+            [&_.mdc-list-item--selected:not(.mdc-list-item--disabled)_span]:text-orange-500!
+            [&::-webkit-scrollbar]:w-[6px]!
+            [&::-webkit-scrollbar-track]:bg-black/20!
+            [&::-webkit-scrollbar-thumb]:bg-white/20!
+            [&::-webkit-scrollbar-thumb]:rounded-full!
+            [&::-webkit-scrollbar-thumb:hover]:bg-orange-500!
+        "
+    >
+        @for (name of getFilterValues('name'); track $index) {
+            <mat-option [value]="name">{{ name }}</mat-option>
+        }
+    </mat-select>
+
+    <mat-select 
+        [value]="filtrationModel.description"
+        (selectionChange)="valueChanged($event.value, 'description')" 
+        (openedChange)="!$event && applyFilter()" 
+        multiple
+        placeholder="Описание"
+        class="
+            w-[160px]
+            h-[40px]
+            bg-[rgb(37,26,46)]!
+            text-white!
+            text-[14px]
+            px-4
+            flex
+            items-center
+            cursor-pointer
+            transition-colors
+            [&_.mat-mdc-select-trigger]:w-full!
+            [&_.mat-mdc-select-trigger]:h-full!
+            [&_.mat-mdc-select-trigger]:flex!
+            [&_.mat-mdc-select-trigger]:items-center!
+            [&_.mat-mdc-select-value]:flex-grow!
+            [&_.mat-mdc-select-value]:w-full!
+            [&_.mat-mdc-select-arrow-wrapper]:ml-auto!
+            [&_.mat-mdc-select-arrow-wrapper]:flex!
+            [&_.mat-mdc-select-arrow-wrapper]:items-center!
+            [&_.mat-mdc-select-trigger]:gap-3!
+            [&_.mat-mdc-select-placeholder]:text-white/60!
+            [&_.mat-mdc-select-placeholder]:transition-colors
+            [&_.mat-mdc-select-value]:text-white!
+            [&_.mat-mdc-select-value]:text-[14px]!
+            [&_.mat-mdc-select-arrow_svg]:fill-white/60!
+            [&_.mat-mdc-select-arrow_svg]:transition-colors
+            [&:hover_.mat-mdc-select-placeholder]:text-orange-500!
+            [&:hover_.mat-mdc-select-arrow_svg]:fill-orange-500!
+        "
+        panelClass="
+            [html_&_.cdk-overlay-pane]:min-w-[440px]!
+            [html_&_.cdk-overlay-pane]:max-w-[440px]!
+            bg-[rgb(37,26,46)]! 
+            w-[440px]!
+            rounded-xl!
+            border 
+            border-white/10! 
+            shadow-2xl!
+            max-h-[300px]!
+            p-1.5
+            [&_.mat-mdc-option]:min-h-[44px]!
+            [&_.mat-mdc-option]:h-auto!
+            [&_.mat-mdc-option]:items-start!
+            [&_.mat-mdc-option]:py-2.5!
+            [&_.mat-mdc-option]:rounded-lg!
+            [&_.mat-mdc-option]:whitespace-normal!
+            [&_.mat-mdc-option]:text-white!
+            [&_.mat-mdc-option_span]:text-[13px]!
+            [&_.mdc-list-item__primary-text]:whitespace-normal!
+            [&_.mdc-list-item__primary-text]:leading-snug!
+            [&_.mdc-list-item__primary-text]:w-full!
+            [&_.mdc-checkbox]:scale-75!
+            [&_.mdc-checkbox]:mr-1.5!
+            [&_.mdc-checkbox]:mt-0.5!
+            [&_.mdc-checkbox]:shrink-0!
+            [&_.mdc-checkbox__background]:border-white/40!
+            [&_.mdc-checkbox__native-control:enabled:checked~.mdc-checkbox__background]:bg-orange-500!
+            [&_.mdc-checkbox__native-control:enabled:checked~.mdc-checkbox__background]:border-orange-500!
+            [&_.mat-mdc-option:hover:not(.mdc-list-item--disabled)]:bg-orange-500/10!
+            [&_.mat-mdc-option.mat-mdc-option-active]:bg-orange-500/10!
+            [&_.mdc-list-item--selected:not(.mdc-list-item--disabled)]:bg-orange-500/15!
+            [&_.mdc-list-item--selected:not(.mdc-list-item--disabled)_span]:text-orange-500!
+            [&::-webkit-scrollbar]:w-[6px]!
+            [&::-webkit-scrollbar-track]:bg-black/20!
+            [&::-webkit-scrollbar-thumb]:bg-white/20!
+            [&::-webkit-scrollbar-thumb]:rounded-full!
+            [&::-webkit-scrollbar-thumb:hover]:bg-orange-500!
+        "
+    >
+        @for (description of getFilterValues('description'); track $index) {
+            <mat-option [value]="description">{{ description }}</mat-option>
+        }
+    </mat-select>
+
+    <mat-select 
+        [value]="filtrationModel.taste" 
+        (selectionChange)="valueChanged($event.value, 'taste')"
+        (openedChange)="!$event && applyFilter()" 
+        multiple
+        placeholder="Вкус"
+        class="
+            w-[160px]
+            h-[40px]
+            bg-[rgb(37,26,46)]!
+            text-white!
+            text-[14px]
+            px-4
+            flex
+            items-center
+            cursor-pointer
+            transition-colors
+            border-r
+            border-neutral-800/80
+            [&_.mat-mdc-select-trigger]:w-full!
+            [&_.mat-mdc-select-trigger]:h-full!
+            [&_.mat-mdc-select-trigger]:flex!
+            [&_.mat-mdc-select-trigger]:items-center!
+            [&_.mat-mdc-select-value]:flex-grow!
+            [&_.mat-mdc-select-value]:w-full!
+            [&_.mat-mdc-select-arrow-wrapper]:ml-auto!
+            [&_.mat-mdc-select-arrow-wrapper]:flex!
+            [&_.mat-mdc-select-arrow-wrapper]:items-center!
+            [&_.mat-mdc-select-trigger]:gap-3!
+            [&_.mat-mdc-select-placeholder]:text-white/60!
+            [&_.mat-mdc-select-placeholder]:transition-colors
+            [&_.mat-mdc-select-value]:text-white!
+            [&_.mat-mdc-select-value]:text-[14px]!
+            [&_.mat-mdc-select-arrow_svg]:fill-white/60!
+            [&_.mat-mdc-select-arrow_svg]:transition-colors
+            [&:hover_.mat-mdc-select-placeholder]:text-orange-500!
+            [&:hover_.mat-mdc-select-arrow_svg]:fill-orange-500!
+        "
+        panelClass="
+            [html_&_.cdk-overlay-pane]:min-w-[340px]!
+            [html_&_.cdk-overlay-pane]:max-w-[340px]!
+            bg-[rgb(37,26,46)]! 
+            w-[340px]!
+            rounded-xl!
+            border 
+            border-white/10! 
+            shadow-2xl!
+            max-h-[280px]!
+            p-1.5
+            [&_.mat-mdc-option]:min-h-[38px]!
+            [&_.mat-mdc-option]:rounded-lg!
+            [&_.mat-mdc-option]:text-white!
+            [&_.mat-mdc-option_span]:text-[14px]!
+            [&_.mdc-checkbox]:scale-75!
+            [&_.mdc-checkbox]:mr-1!
+            [&_.mdc-checkbox__background]:border-white/40!
+            [&_.mdc-checkbox__native-control:enabled:checked~.mdc-checkbox__background]:bg-orange-500!
+            [&_.mdc-checkbox__native-control:enabled:checked~.mdc-checkbox__background]:border-orange-500!
+            [&_.mat-mdc-option:hover:not(.mdc-list-item--disabled)]:bg-orange-500/10!
+            [&_.mat-mdc-option.mat-mdc-option-active]:bg-orange-500/10!
+            [&_.mdc-list-item--selected:not(.mdc-list-item--disabled)]:bg-orange-500/15!
+            [&_.mdc-list-item--selected:not(.mdc-list-item--disabled)_span]:text-orange-500!
+            [&::-webkit-scrollbar]:w-[6px]!
+            [&::-webkit-scrollbar-track]:bg-black/20!
+            [&::-webkit-scrollbar-thumb]:bg-white/20!
+            [&::-webkit-scrollbar-thumb]:rounded-full!
+            [&::-webkit-scrollbar-thumb:hover]:bg-orange-500!
+        "
+    >
+        @for (taste of getFilterValues('taste'); track $index) {
+            <mat-option [value]="taste">{{ taste }}</mat-option>
+        }
+    </mat-select>
+
+    <div class="flex items-center gap-1 px-4 border border-neutral-800 rounded-none bg-[rgb(37,26,46)] h-[40px] w-[250px] transition-colors hover:border-orange-500">
+  
+        <mat-date-range-input [rangePicker]="picker" class="
+            flex! 
+            items-center! 
+            text-[14px] 
+            text-white 
+            [&_.mat-date-range-input-container]:w-[180px]!
+            [&_.mat-mdc-date-range-input-container]:w-[180px]!
+            [&_.mat-date-range-input-container]:flex!
+            [&_.mat-date-range-input-container]:justify-between!
+            [&_.mat-mdc-date-range-input-container]:flex!
+            [&_.mat-mdc-date-range-input-container]:justify-between!
+            [&_input]:w-[75px]!
+            [&_input]:min-w-[75px]!
+        ">
+            <input matStartDate placeholder="От" (dateChange)="onStartDate($event)" class="w-[75px]! bg-transparent text-white outline-none placeholder:text-white/40 text-center">
+            <input matEndDate placeholder="До" (dateChange)="onEndDate($event)" class="w-[75px]! bg-transparent text-white outline-none placeholder:text-white/40 text-center">
+        </mat-date-range-input>
+
+        <mat-datepicker-toggle matSuffix [for]="picker" class="
+            [&_button]:w-6! 
+            [&_button]:h-6! 
+            [&_button]:min-w-0! 
+            [&_button]:p-0! 
+            [&_svg]:fill-white/60! 
+            [&:hover_svg]:fill-orange-500! 
+            [&_svg]:transition-colors
+            ml-4
+        "></mat-datepicker-toggle>
+        
+        <mat-date-range-picker #picker panelClass="custom-calendar-popup"></mat-date-range-picker>
+    </div>
+
+    <button
+        type="button"
+        aria-label="Сбросить фильтры"
+        (click)="resetFilters()"
+        class="
+        flex
+        items-center
+        gap-1.5
+        h-[40px]
+        px-4
+        bg-[rgb(37,26,46)]!
+        text-white/60!
+        text-[14px]!
+        border-l
+        border-neutral-800/80
+        cursor-pointer
+        transition-colors
+        duration-150
+        hover:bg-[rgb(45,32,58)]!
+        hover:text-orange-500!
+        ">
+        <mat-icon class="text-base! w-4! h-4! flex! items-center! justify-center! [&_svg]:fill-current!">close</mat-icon>
+        Сбросить
+    </button>
+
+</div>
