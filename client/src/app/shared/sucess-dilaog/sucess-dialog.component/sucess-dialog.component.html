@@ -1,0 +1,29 @@
+<div class="bg-[rgb(37,26,46)] border border-neutral-800/20! p-6 rounded-xl! flex flex-col items-center max-w-[350px] text-center shadow-2xl overflow-hidden!">
+      
+      <div class="w-12 h-12 rounded-full bg-emerald-500/10 flex items-center justify-center mb-4 border border-emerald-500/30">
+        <mat-icon class="text-emerald-400! flex items-center justify-center">check_circle</mat-icon>
+      </div>
+
+      <h3 mat-dialog-title class="text-white! font-medium text-[18px] mb-2! p-0! border-none! border-b-0!">
+        Успешно!
+      </h3>
+
+      <div mat-dialog-content class="text-white/60 text-[14px] mb-6! p-0! w-full border-none!">
+        {{ data.message }}
+      </div>
+
+      <div mat-dialog-actions class="w-full p-0! flex justify-center border-none! border-t-0!">
+        <button 
+          mat-button 
+          (click)="dialogRef.close()"
+          class="
+            w-full h-[40px] px-6
+            bg-orange-500 text-white font-medium text-[14px]
+            rounded-lg shadow-lg cursor-pointer transition-colors duration-150
+            hover:bg-orange-600 active:scale-[0.98]
+          "
+        >
+          Отлично
+        </button>
+      </div>
+</div>
